@@ -24,7 +24,7 @@ Description: "This profile defines how the AdministrableProductDefinition of a p
 * unitOfPresentation 0..1
   * ^short = "Unit of presentation (EDQM), e.g. Tablet."
 
-* routeOfAdministration 0..*
+* routeOfAdministration 1..*
   * ^short = "Route of administration (EDQM), e.g. Oral use."
   * insert NotUsed(modifierExtension)
   * code 1..1
