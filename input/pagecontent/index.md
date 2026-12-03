@@ -23,12 +23,9 @@ The production FHIR server can be reached at [https://api.umcterminologies.org/i
 ##### Preview
 The preview FHIR server can be reached at [https://api-demo.umcterminologies.org/idmp](https://api-demo.umcterminologies.org/idmp). To get access to the preview server, please contact asa.parnaste [at] who-umc.org.
 
-
-
 ### Dependencies
 
 {% include dependency-table.xhtml %}
-
 
 ### Cross Version Analysis
 
@@ -80,5 +77,10 @@ The preview FHIR server can be reached at [https://api-demo.umcterminologies.org
 <td>Mikael Nilsson</td>
 <td>Uppsala Monitoring Centre</td>
 <td>mikael.nilsson [at] who-umc.org</td>
+</tr><tr class="even">
+<td>Author</td>
+<td>Mattias Lindberg</td>
+<td>Uppsala Monitoring Centre</td>
+<td>mattias.lindberg [at] who-umc.org</td>
 </tr></tbody>
 </table>
