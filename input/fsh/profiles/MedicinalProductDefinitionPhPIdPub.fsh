@@ -94,7 +94,7 @@ Description: "This profile defines how the MedicinalProductDefinition representi
 * contained ^slicing.discriminator.type = #type
 * contained ^slicing.discriminator.path = "$this"
 * contained ^slicing.rules = #open
-* contained ^slicing.description = "Slice contained resources by resource type"
+* contained ^slicing.description = "Slice contained resources by resource type."
 * contained contains regulatedAuthorization 0..* and organization 0..* and ingredient 0..* and administrableProductDefinition 0..*
 * contained[administrableProductDefinition] only AdministrableProductDefinitionMpdPub
 * contained[administrableProductDefinition] ^short = "Contained AdministrableProductDefinition of the product, referencing the product with formOf = #."
@@ -108,7 +108,7 @@ Description: "This profile defines how the MedicinalProductDefinition representi
 * insert NotUsed(contained[organization].text)
 * insert NotUsed(contained[organization].active)
 * contained[organization].name 1..1
-  * ^short = "Name of the Marketing Authorization Holder."
+  * ^short = "Name of the Marketing Authorization Holder"
 * contained[organization].alias 0..*
   * ^short = "Alternative names of the Marketing Authorization Holder (repeatable)."
 * contained[regulatedAuthorization] only RegulatedAuthorization
