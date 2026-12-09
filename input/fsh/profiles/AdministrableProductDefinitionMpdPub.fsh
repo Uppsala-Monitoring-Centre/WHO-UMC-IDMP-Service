@@ -6,7 +6,7 @@ Profile: AdministrableProductDefinitionMpdPub
 Parent: AdministrableProductDefinition
 Id: AdministrableProductDefinition-mpd-pub
 Title: "AdministrableProductDefinition (Medicinal Product Publish)"
-Description: "This profile defines how the AdministrableProductDefinition of a published MedicinalProductDefinition is published by UMC terminologies. It is a contained resource of the MedicinalProductDefinition (it has no PhPID of its own) and describes the administrable form of the product. Its ingredients are given by contained Ingredient resources (Ingredient (Medicinal Product Publish)) that reference this resource with Ingredient.for."
+Description: "TODO: REMOVE TODO: This profile defines how the AdministrableProductDefinition of a published MedicinalProductDefinition is published by UMC terminologies. It is a contained resource of the MedicinalProductDefinition (it has no PhPID of its own) and describes the administrable form of the product. Its ingredients are given by contained Ingredient resources (Ingredient (Medicinal Product Publish)) that reference this resource with Ingredient.for."
 
 * meta.source 1..1
 
